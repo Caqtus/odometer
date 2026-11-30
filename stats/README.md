@@ -35,7 +35,6 @@ _github clones: "operations" count every clone/fetch action, "people" count uniq
 | 2026-11-19 | 0 | 0 | 0 | 0 |
 | 2026-11-18 | 0 | 0 | 0 | 0 |
 | 2026-11-17 | 0 | 0 | 0 | 0 |
-| 2026-11-16 | 0 | 0 | 0 | 0 |
 
 ## Weekly — this week + up to 25 before
 
