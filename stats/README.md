@@ -1,18 +1,18 @@
 # Repository stats
 
-Last data: `2026-11-28`
+Last data: `2026-11-29`
 
 ## Totals
 
-**Total clones:** 261 · **Repo views:** 146
+**Total clones:** 283 · **Repo views:** 147
 
 | metric | total | last 14 days |
 |---|---:|---:|
-| **total clones** | 261 | 261 |
-| github views | 146 | 146 |
-| github unique visitors | 4 | 4 |
-| github clones (operations) | 261 | 261 |
-| github unique cloners (people) | 120 | 120 |
+| **total clones** | 283 | 283 |
+| github views | 147 | 147 |
+| github unique visitors | 5 | 5 |
+| github clones (operations) | 283 | 283 |
+| github unique cloners (people) | 132 | 132 |
 | stars | 0 | 0 |
 | forks | 0 | 0 |
 | release downloads | 0 | 0 |
@@ -23,6 +23,7 @@ _github clones: "operations" count every clone/fetch action, "people" count uniq
 
 | date | views | unique visitors | clones | unique cloners |
 |---|---:|---:|---:|---:|
+| 2026-11-29 | 1 | 1 | 22 | 12 |
 | 2026-11-28 | 0 | 0 | 33 | 18 |
 | 2026-11-27 | 0 | 0 | 8 | 6 |
 | 2026-11-26 | 25 | 1 | 26 | 14 |
@@ -34,13 +35,12 @@ _github clones: "operations" count every clone/fetch action, "people" count uniq
 | 2026-11-20 | 0 | 0 | 0 | 0 |
 | 2026-11-19 | 0 | 0 | 0 | 0 |
 | 2026-11-18 | 0 | 0 | 0 | 0 |
-| 2026-11-17 | 0 | 0 | 0 | 0 |
 
 ## Weekly — this week + up to 25 before
 
 | week of | days | views | unique visitors | clones | unique cloners |
 |---|---:|---:|---:|---:|---:|
-| 2026-11-23 | 6 | 146 | 4 | 261 | 120 |
+| 2026-11-23 | 7 | 147 | 5 | 283 | 132 |
 | 2026-11-16 | 7 | 0 | 0 | 0 | 0 |
 | 2026-11-09 | 6 | 0 | 0 | 0 | 0 |
 
