@@ -8,11 +8,11 @@ Last data: `2026-12-29`
 
 | metric | total | last 14 days |
 |---|---:|---:|
-| **total clones** | 763 | 233 |
+| **total clones** | 763 | 215 |
 | github views | 159 | 0 |
 | github unique visitors | 9 | 0 |
-| github clones (operations) | 763 | 233 |
-| github unique cloners (people) | 431 | 148 |
+| github clones (operations) | 763 | 215 |
+| github unique cloners (people) | 431 | 135 |
 | stars | 0 | 0 |
 | forks | 0 | 0 |
 | release downloads | 0 | 0 |
@@ -35,7 +35,6 @@ _github clones: "operations" count every clone/fetch action, "people" count uniq
 | 2026-12-20 | 0 | 0 | 18 | 10 |
 | 2026-12-19 | 0 | 0 | 15 | 10 |
 | 2026-12-18 | 0 | 0 | 25 | 16 |
-| 2026-12-17 | 0 | 0 | 18 | 13 |
 
 ## Weekly — this week + up to 25 before
 
